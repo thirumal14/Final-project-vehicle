@@ -1,0 +1,26 @@
+2026-01-26T13:00:36.067Z - Error: Invalid regular expression: /^[$/i: Unterminated character class
+Stack: SyntaxError: Invalid regular expression: /^[$/i: Unterminated character class
+    at new RegExp (<anonymous>)
+    at file:///C:/Users/User/Desktop/Final/server/routes/jobs.js:42:36
+    at Layer.handleRequest (C:\Users\User\Desktop\Final\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\User\Desktop\Final\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\User\Desktop\Final\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\User\Desktop\Final\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\User\Desktop\Final\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\User\Desktop\Final\node_modules\router\index.js:295:15
+    at param (C:\Users\User\Desktop\Final\node_modules\router\index.js:600:14)
+    at param (C:\Users\User\Desktop\Final\node_modules\router\index.js:610:14)
+
+2026-01-26T13:01:08.548Z - Error: Invalid regular expression: /^[$/i: Unterminated character class
+Stack: SyntaxError: Invalid regular expression: /^[$/i: Unterminated character class
+    at new RegExp (<anonymous>)
+    at file:///C:/Users/User/Desktop/Final/server/routes/jobs.js:42:36
+    at Layer.handleRequest (C:\Users\User\Desktop\Final\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\User\Desktop\Final\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\User\Desktop\Final\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\User\Desktop\Final\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\User\Desktop\Final\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\User\Desktop\Final\node_modules\router\index.js:295:15
+    at param (C:\Users\User\Desktop\Final\node_modules\router\index.js:600:14)
+    at param (C:\Users\User\Desktop\Final\node_modules\router\index.js:610:14)
+

@@ -1,0 +1,89 @@
+[dotenv@17.2.3] injecting env (3) from server/.env -- tip: 👥 sync secrets across teammates & machines: https://dotenvx.com/ops
+MongoDB URI loaded successfully.
+Connecting to MongoDB...
+URI: mongodb+srv://gnanarubanthirumal14_db_user:GWjwr0Vhx1w7fDVt@cluster0.uskwfov.mongodb.net/?appName=Cluster0
+Server running in development mode on port 5001
+MongoDB Connected: ac-jxsqlq0-shard-00-01.uskwfov.mongodb.net
+Database Name: test
+[REAL OTP SENT] To: +940767267558, Code: 949553
+[DEBUG] Search Request for Plate: 'CBO 7387'
+[DEBUG] Result: Found: CBO 7387
+[DEBUG] Search Request for Plate: 'CBO 7387'
+[DEBUG] Result: Found: CBO 7387
+[DEBUG] Search Request for Plate: 'CBO 7387'
+[DEBUG] Result: Found: CBO 7387
+[DEBUG] Search Request for Plate: 'CBO 7387'
+[DEBUG] Result: Found: CBO 7387
+[DEBUG] Search Request for Plate: 'CBO 7387'
+[DEBUG] Result: Found: CBO 7387
+[DEBUG] Search Request for Plate: 'CBO 7387'
+[DEBUG] Result: Found: CBO 7387
+[DEBUG] Search Request for Plate: 'CBO 7387'
+[DEBUG] Result: Found: CBO 7387
+[DEBUG] Search Request for Plate: 'CBO 7387'
+[DEBUG] Result: Found: CBO 7387
+[DEBUG] Search Request for Plate: 'CBO 7387'
+[DEBUG] Result: Found: CBO 7387
+[DEBUG] Search Request for Plate: 'CBO 7387'
+[DEBUG] Result: Found: CBO 7387
+[DEBUG] Search Request for Plate: 'CBO 7387'
+[DEBUG] Result: Found: CBO 7387
+[DEBUG] Search Request for Plate: 'CBO 7387'
+[DEBUG] Result: Found: CBO 7387
+[DEBUG] Search Request for Plate: 'CBO 7387'
+[DEBUG] Result: Found: CBO 7387
+[DEBUG] Search Request for Plate: 'CBO 7387'
+[DEBUG] Result: Found: CBO 7387
+[DEBUG] Search Request for Plate: 'CBO 7387'
+[DEBUG] Result: Found: CBO 7387
+[DEBUG] Update Vehicle Request - ID: 69e473a6253bef507e8ec1cb
+[DEBUG] Request Body: {
+  make: 'Toyota',
+  model: 'Premio',
+  plateNumber: 'CBF 5566',
+  frameNumber: 'TCH1234',
+  engineNumber: 'TPENG1234',
+  manufactureYear: 2017,
+  registeredYear: 2019
+}
+[REAL OTP SENT] To: +940773920035, Code: 158246
+[REAL OTP SENT] To: +940773920035, Code: 739127
+[REAL OTP SENT] To: +940773920035, Code: 954686
+[DEBUG] Search Request for Plate: 'CBO 7387'
+[DEBUG] Result: Found: CBO 7387
+[DEBUG] Search Request for Plate: 'CBF 5765'
+[DEBUG] Result: Found: CBF 5765
+[DEBUG] Search Request for Plate: 'CBF 5765'
+[DEBUG] Result: Found: CBF 5765
+[DEBUG] Search Request for Plate: 'CBO 7387'
+[DEBUG] Result: Found: CBO 7387
+[DEBUG] Search Request for Plate: 'CBF 5675'
+[DEBUG] Result: Not Found
+[DEBUG] Search Request for Plate: 'CBF 5665'
+[DEBUG] Result: Not Found
+[DEBUG] Search Request for Plate: 'CBF 5465'
+[DEBUG] Result: Not Found
+[DEBUG] Search Request for Plate: 'CBF 5765'
+[DEBUG] Result: Found: CBF 5765
+[DEBUG] Search Request for Plate: 'CBF 5765'
+[DEBUG] Result: Found: CBF 5765
+[DEBUG] Update Vehicle Request - ID: 69d73d8c1916f2f8058d12b3
+[DEBUG] Request Body: {
+  make: 'Honda',
+  model: 'City Rs Turbo 2025',
+  plateNumber: 'CBO 7387',
+  frameNumber: 'HCCH12345',
+  engineNumber: 'ENG12345',
+  manufactureYear: 2025,
+  registeredYear: 2025
+}
+[DEBUG] Search Request for Plate: 'CBO 7387'
+[DEBUG] Result: Found: CBO 7387
+[DEBUG] Search Request for Plate: 'CBF 5765'
+[DEBUG] Result: Found: CBF 5765
+[DEBUG] Search Request for Plate: 'CBO 7387'
+[DEBUG] Result: Found: CBO 7387
+[DEBUG] Search Request for Plate: 'Cbo 7387'
+[DEBUG] Result: Found: CBO 7387
+[DEBUG] Search Request for Plate: 'cbo 7387'
+[DEBUG] Result: Found: CBO 7387
